@@ -106,3 +106,50 @@ body {
     font-size: 0.8rem;
 }
 
+/*PAGE 3*/
+body {
+    background-color: lightcyan;
+}
+.contact{
+    text-align: center;
+    padding: 30px 15px;
+}
+.contact-grid{
+    display:grid;
+    gap: 20px;
+    grid-template-columns: repeat(1fr, 1fr);
+    max-width: 800px;
+    margin: 30px auto;
+}
+.contact-box{
+    background: white;
+    border-radius: 7px;
+    padding: 20px;
+}
+.contact-box input,
+.contact-box textarea{
+    border: 1px solid cadetblue;
+    border-radius: 5px;
+    margin-top: 10px;
+    padding: 10px;
+    width: 100%;
+}
+.contact-box textarea{
+    height: 90px;
+}
+.contact-box button{
+    cursor: pointer;
+    border-radius: 20px;
+    border:none;
+    color:aqua;
+    background-color: lightgrey;
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+}
+.contact-box button:hover{
+    background-color: grey;
+}
+
+
+

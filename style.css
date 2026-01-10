@@ -151,5 +151,44 @@ body {
     background-color: grey;
 }
 
-
-
+/*PAGE 4*/
+body {
+    background-color: lightcyan;
+}
+.video-layout{
+    text-align: center;
+    padding: 40px 20px;
+}
+.video-grid{
+    display:grid;
+    text-align: left;
+    margin: 25px auto;
+    gap: 15px;
+    grid-template-columns:(2, 1fr);
+    max-width: 800px;
+}
+.video-placeholder{
+    color: blue;
+    background-color: lightskyblue;
+    font-size: 1.3rem;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 200px;
+    border-radius: 10px;
+}
+.video-placeholder span {
+    color: burlywood;
+    font-size: 2rem;
+}
+.video-info{
+    padding: 15px;
+    border-radius: 15px;
+    background-color: lightgray;
+}
+.video-info li{
+    padding: 30px;
+}
+.video-info li{
+    margin-bottom: 15px;
+}

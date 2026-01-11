@@ -192,3 +192,49 @@ body {
 .video-info li{
     margin-bottom: 15px;
 }
+
+/*PAGE 5*/
+body {
+    background-color: lightcyan;
+}
+.sitereport{
+    padding: 40px 20px;
+}
+.site-report h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+.report-grid{
+    display: grid;
+    margin: auto;
+    gap: 40px;
+    grid-template-columns:(2fr, 1fr);
+    max-width: 1000px;
+}
+.report-text{
+    background-color: lightpink;
+    line-height: 1.9;
+    border-radius: 15px;
+    padding: 20px;
+}
+.report-validation{
+    background-color: lightpink;
+    border-radius: 15px;
+    padding: 20px;
+}
+.validation-box{
+    background-color: lightpink;
+    text-align: center;
+    color: rgb(6, 133, 59);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-top: 15px;
+    height: 100px;
+    border: 3px dashed rgb(11, 170, 75);
+}
+@media(max-width: 800px){
+    .report-grid{
+        grid-template-columns: 1fr;
+    }
+}

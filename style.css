@@ -105,6 +105,18 @@ body {
     color: grey;
     font-size: 0.8rem;
 }
+@media (max-width: 768px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .about {
+        grid-template-columns: 1fr;
+    }
+}
+
+
 
 /*PAGE 3*/
 body {
@@ -197,6 +209,17 @@ body {
 .video-info li{
     margin-bottom: 15px;
 }
+@media (max-width: 768px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    iframe {
+        width: 100%;
+        height: 220px;
+    }
+}
+
 
 /*PAGE 5*/
 body {
@@ -241,5 +264,36 @@ body {
 @media(max-width: 800px){
     .report-grid{
         grid-template-columns: 1fr;
+    }
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+        color: black;
+    }
+    .nav-a {
+        display: none;
+        flex-direction: column;
+        background-color: aquamarine;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        text-align: center;
+        padding: 20px 0;
+    }
+    #menu-toggle:checked + .hamburger + .nav-a {
+        display: flex;
     }
 }

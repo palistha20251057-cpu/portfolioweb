@@ -10,6 +10,8 @@
 <header>
     <nav class="navbar">
         <h1>My Portfolio</h1>
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">&#9776;</label>
         <ul class="nav-a">
             <li><a href="index.html">MENU </a></li>
             <li><a href="project.html">CONTACT </a></li>
@@ -29,19 +31,17 @@
             <p>Email address: palisthashrestha94@gmail.com</p>
             <p> Course: Bachelors in Computer Science</p>
             <p> LinkedIn: linkedin.com/in/palistha-shrestha-94</p>
+<form action="mailto:palisthashrestha94@gmail.com"
+    method="post"
+    enctype="text/plain">
 
-            <form class="contact-box"
-            action="your-email"
-            method="post-here"
-            enctype="text/plain">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" placeholder="Your Message" required></textarea>
 
-            <h3> Send a message</h3>
-            <input type="text" name="name" placeholder="Your name"required>
-            <input type="email" name="email" placeholder="Your email" required>
-            <textarea name="message" placeholder="Your message" required></textarea>
-            <button type="submit"> Send</button>
+    <input type="submit" value="Submit Message">
+</form>
 
-            <input type="submit" value="Submit message">
         </form>
         </div>
     </section>
